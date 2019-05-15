@@ -11,3 +11,13 @@ This project uses Transifex to localize their content. If you want to contribute
 The Open Cities Guide pages are written in [Markdown](https://en.wikipedia.org/wiki/Markdown) therefore some strings might include some markup language. To keep the markup in the translation box you can click on "Copy source string (Ctrl+g)" and then edit the part to be translated only. You can also open the "Editor Preferences" and "Enable raw editor mode".
 
 For the complete documentation you can check the [Transifex website](https://docs.transifex.com).
+
+### Images
+
+Images with a translation must be renamed in Transifex by adding the code language before the file extension. For example, the Open Cities Process Diagram French version must be renamed from the English version
+
+`<img src="/images/posts/introduction/OC_process3-crop-2.jpg">`
+
+to
+
+`<img src="/images/posts/introduction/OC_process3-crop-2-fr.jpg">`
