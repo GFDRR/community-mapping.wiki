@@ -14,7 +14,7 @@ For the complete documentation you can check the [Transifex website](https://doc
 
 ### Images
 
-Images with a translation must be renamed in Transifex by adding the code language before the file extension. For example, the Open Cities Process Diagram French version must be renamed from the English version
+Images with a translation must be referenced in Transifex by adding the code language before the file extension. For example, the Open Cities Process Diagram French version must be renamed from the English version
 
 `<img src="/images/posts/introduction/OC_process3-crop-2.jpg">`
 
