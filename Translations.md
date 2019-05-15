@@ -1,7 +1,7 @@
 # How to translate the Open Cities Guide website.
 
 This project uses Transifex to localize their content. If you want to contribute to translations you have to do the following:
-1. Go to the [Transifex project page](https://www.transifex.com/ithaca/open-cities-guide/).
+1. Go to the [Transifex project page](https://www.transifex.com/gfdrr-labs/open-cities-guide/).
 2. If you already signed in to Transifex you will access the Open Cities Guide project dashboard. Otherwise click on the button "Help translate Open Cities Guide" and then sign in.
 3. In the project dashboard click on the "Translate" button.
 4. Select a language to get started.
